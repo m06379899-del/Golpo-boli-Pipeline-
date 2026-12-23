@@ -1,0 +1,35 @@
+# outputs
+out/
+*.mp4
+*.mov
+*.mkv
+*.webm
+!examples/**/assets/*.mp4
+*.render.json
+*.qa.json
+batch_report.json
+
+# python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# editors / OS
+.vscode/
+.idea/
+.DS_Store
+
+# secrets - never commit credentials
+.env
+*.pem
+*.key

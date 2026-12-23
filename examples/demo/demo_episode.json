@@ -1,0 +1,153 @@
+{
+  "schema_version": "1.0",
+  "episode_id": "demo-ep01-orbits",
+  "title": {
+    "bn": "গ্রহগুলো কেন সূর্যের চারপাশে ঘোরে?",
+    "en": "Why do planets orbit the Sun?"
+  },
+  "base_dir": "assets",
+  "output": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "crf": 19,
+    "preset": "medium"
+  },
+  "scenes": [
+    {
+      "id": "hook-orbits",
+      "source": "scene1_orbits.png",
+      "duration": 5.0,
+      "framing": {
+        "mode": "contain_blur",
+        "focal_point": [
+          0.5,
+          0.5
+        ]
+      },
+      "motion": {
+        "preset": "zoom_in",
+        "amount": 0.12
+      },
+      "transition_out": {
+        "type": "crossfade",
+        "duration": 0.5
+      }
+    },
+    {
+      "id": "atom",
+      "source": "scene2_atom.png",
+      "duration": 5.0,
+      "framing": "cover",
+      "motion": "pan_right",
+      "transition_out": {
+        "type": "crossfade",
+        "duration": 0.5
+      }
+    },
+    {
+      "id": "prism-clip",
+      "source": "scene3_prism.mp4",
+      "duration": 5.0,
+      "framing": "contain_blur",
+      "motion": "static",
+      "transition_out": "cut"
+    },
+    {
+      "id": "ocean-outro",
+      "source": "scene4_ocean.png",
+      "duration": 5.5,
+      "framing": "cover",
+      "motion": {
+        "preset": "zoom_out",
+        "amount": 0.15
+      }
+    }
+  ],
+  "overlays": [
+    {
+      "id": "watermark",
+      "source": "logo_golpo_boli.png",
+      "position": {
+        "x": 0.07,
+        "y": 0.125
+      },
+      "anchor": "top_left",
+      "width": 0.34,
+      "opacity": 0.9
+    },
+    {
+      "id": "episode-badge",
+      "source": "badge_ep01.png",
+      "start": 0.0,
+      "end": 4.5,
+      "position": {
+        "x": 0.82,
+        "y": 0.125
+      },
+      "anchor": "top_right",
+      "width": 0.13,
+      "fade": 0.3
+    },
+    {
+      "id": "orbit-callout",
+      "source": "callout_orbit.png",
+      "start": 8.0,
+      "end": 11.5,
+      "position": {
+        "x": 0.44,
+        "y": 0.36
+      },
+      "anchor": "center",
+      "width": 0.55,
+      "fade": 0.25
+    },
+    {
+      "id": "progress",
+      "type": "progress_bar",
+      "position": {
+        "x": 0.5,
+        "y": 0.772
+      },
+      "width": 0.86,
+      "height_px": 12,
+      "color": "#FFD23F",
+      "comment": "just below the subtitle band, above the bottom UI zone (1500px)"
+    }
+  ],
+  "audio": {
+    "music": {
+      "source": "music.wav"
+    },
+    "music_volume_db": -18,
+    "ducking": true,
+    "fade_in": 0.6,
+    "fade_out": 1.2,
+    "loudness_normalize": true,
+    "target_lufs": -14,
+    "true_peak": -1.5
+  },
+  "variants": {
+    "bn": {
+      "voiceover": "voice_bn.wav",
+      "subtitles": {
+        "source": "subs_bn.srt",
+        "style": {
+          "position": "lower",
+          "box": false,
+          "highlight": "karaoke"
+        }
+      }
+    },
+    "en": {
+      "voiceover": "voice_en.wav",
+      "subtitles": {
+        "source": "subs_en.srt",
+        "style": {
+          "position": "lower",
+          "box": true
+        }
+      }
+    }
+  }
+}

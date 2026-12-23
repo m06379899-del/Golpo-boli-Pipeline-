@@ -1,0 +1,20 @@
+1
+00:00:00,300 --> 00:00:03,600
+Why do the planets keep circling the Sun?
+
+2
+00:00:03,900 --> 00:00:07,600
+Every planet wants to fly off
+in a straight line,
+
+3
+00:00:07,900 --> 00:00:11,600
+but the Sun's gravity keeps pulling it back.
+
+4
+00:00:11,900 --> 00:00:15,400
+So they keep falling around it in orbits.
+
+5
+00:00:15,700 --> 00:00:19,200
+Can you guess why the Moon orbits the Earth?
