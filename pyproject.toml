@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "golpo-pipeline"
+version = "1.0.0"
+description = "Golpo Boli 2D science Shorts animation & render pipeline (9:16, Bangla/English subtitles, batch rendering, QA)"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "Proprietary - Golpo Boli" }
+authors = [{ name = "Golpo Boli" }]
+dependencies = ["pillow>=10", "numpy>=1.24", "pyyaml>=6"]
+
+[project.optional-dependencies]
+dev = ["pytest>=7"]
+
+[project.scripts]
+golpo-pipeline = "golpo_pipeline.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+addopts = "-ra"
+markers = ["integration: runs ffmpeg renders (slower)"]
